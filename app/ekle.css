@@ -49,6 +49,7 @@ body.ekle{height:auto;min-height:100%;background:#0E7490;color:#fff;font:500 18p
 .ekle details{border-bottom:1px solid rgba(255,255,255,.25)}
 .ekle summary{padding:16px 0;font-weight:800;cursor:pointer}
 .ekle details p{margin:0 0 18px}
+.ekle details .kopya{margin:0 0 20px}
 .ekle .ac{margin-top:36px;width:100%;background:#0B4F63;color:#fff}
 .ekle .alt{font-size:16px;margin-top:12px}
 .ekle :focus-visible{outline:3px solid #7FE6F7;outline-offset:3px;border-radius:8px}

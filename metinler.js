@@ -3,14 +3,14 @@ window.METINLER = {
   "en": {
     "get": "Get it on Google Play",
     "more": "See what it does",
-    "note": "Free. For Android, iPhone, iPad and your browser.",
+    "note": "Free. An app on Android; a web version on iPhone, iPad and computers.",
     "lang": "Language",
     "days": "Each square is one day of your 30. Tap it, tick it, and add a note or the number of pages you read if you like.",
     "focus": "Pomodoro, stopwatch or timer. Whichever you start, you can link it to a goal.",
     "facts": [
       [
         "Your data is yours",
-        "Goals are stored on your device. Back them up to your own Google Drive on Android, or to a file on iPhone and the web."
+        "Goals are stored on your device. Back them up to your own Google Drive on Android and computers, or to a file on iPhone and iPad."
       ],
       [
         "iPhone, iPad and web",
@@ -62,19 +62,23 @@ window.METINLER = {
     ],
     "apple": "Add to iPhone or iPad",
     "web": "Use it on the web",
-    "warn": ["The web version is lighter", "Reminder notifications and automatic Drive backup work only in the Android app. If you have an Android phone, the app on Google Play is the best way to use HedefApp.", "Continue on the web"]
+    "warn": [
+      "The web version is lighter",
+      "Reminder notifications work only in the Android app, and on the web you back up to Drive by hand. If you have an Android phone, the app on Google Play is the best way to use HedefApp.",
+      "Continue on the web"
+    ]
   },
   "tr": {
     "get": "Google Play'den indir",
     "more": "Neler yapabiliyor?",
-    "note": "Ücretsiz. Android, iPhone, iPad ve tarayıcı için.",
+    "note": "Ücretsiz. Android’de uygulama; iPhone, iPad ve bilgisayarda web sürümü.",
     "lang": "Dil",
     "days": "30 günün bir kutusu bir gündür. Dokun, işaretle, istersen o güne bir not ya da okuduğun sayfa sayısını ekle.",
     "focus": "Pomodoro, kronometre ya da zamanlayıcı. Hangisini açarsan aç, hedefine bağlayabilirsin.",
     "facts": [
       [
         "Verin sende",
-        "Hedeflerin cihazında saklanır. Android’de kendi Google Drive’ına, iPhone’da ve web’de dosyaya yedeklersin."
+        "Hedeflerin cihazında saklanır. Android’de ve bilgisayarda kendi Google Drive’ına, iPhone ve iPad’de dosyaya yedeklersin."
       ],
       [
         "iPhone, iPad ve web",
@@ -126,19 +130,23 @@ window.METINLER = {
     ],
     "apple": "iPhone ya da iPad’e ekle",
     "web": "Web’de kullan",
-    "warn": ["Web sürümünde her şey yok", "Hatırlatma bildirimleri ve otomatik Drive yedeği yalnızca Android uygulamasında çalışır. Telefonun Android ise en iyi deneyim Google Play’deki uygulamada.", "Web’de devam et"]
+    "warn": [
+      "Web sürümünde her şey yok",
+      "Hatırlatma bildirimleri yalnızca Android uygulamasında çalışır, Drive yedeği de web’de elle alınır. Telefonun Android ise en iyi deneyim Google Play’deki uygulamada.",
+      "Web’de devam et"
+    ]
   },
   "zh": {
     "get": "前往 Google Play 下载",
     "more": "看看能做什么",
-    "note": "免费，适用于 Android、iPhone、iPad 和浏览器。",
+    "note": "免费。Android 有应用，iPhone、iPad 和电脑使用网页版。",
     "lang": "语言",
     "days": "一格就是一天。点一下即可打勾，还可以写备注或记录读了多少页。",
     "focus": "番茄钟、秒表或定时器，都可以关联到目标。",
     "facts": [
       [
         "数据归你",
-        "目标保存在你的设备上。Android 可备份到你自己的 Google 云端硬盘，iPhone 和网页版可备份为文件。"
+        "目标保存在你的设备上。Android 和电脑可备份到你自己的 Google 云端硬盘，iPhone 和 iPad 可备份为文件。"
       ],
       [
         "iPhone、iPad 和网页版",
@@ -190,19 +198,23 @@ window.METINLER = {
     ],
     "apple": "添加到 iPhone 或 iPad",
     "web": "在网页中使用",
-    "warn": ["网页版功能较少", "提醒通知和云端硬盘自动备份只有 Android 应用支持。如果你用 Android 手机，Google Play 上的应用体验最完整。", "继续使用网页版"]
+    "warn": [
+      "网页版功能较少",
+      "提醒通知只有 Android 应用支持，网页版的云端硬盘备份需要手动进行。如果你用 Android 手机，Google Play 上的应用体验最完整。",
+      "继续使用网页版"
+    ]
   },
   "ja": {
     "get": "Google Play で入手",
     "more": "できることを見る",
-    "note": "無料。Android、iPhone、iPad、ブラウザで使えます。",
+    "note": "無料。Android はアプリ、iPhone・iPad・パソコンはウェブ版で使えます。",
     "lang": "言語",
     "days": "ひとマスが一日。タップしてチェックし、メモや読んだページ数も残せます。",
     "focus": "ポモドーロ、ストップウォッチ、タイマー。どれも目標にひも付けられます。",
     "facts": [
       [
         "データはあなたのもの",
-        "目標は端末の中に保存されます。Android では自分の Google ドライブに、iPhone とブラウザではファイルにバックアップできます。"
+        "目標は端末の中に保存されます。Android とパソコンでは自分の Google ドライブに、iPhone と iPad ではファイルにバックアップできます。"
       ],
       [
         "iPhone、iPad、ブラウザ",
@@ -254,19 +266,23 @@ window.METINLER = {
     ],
     "apple": "iPhone・iPad に追加",
     "web": "ブラウザで使う",
-    "warn": ["ウェブ版でできないこと", "リマインダー通知とドライブへの自動バックアップは Android アプリだけで使えます。Android をお使いなら、Google Play のアプリがいちばん便利です。", "ウェブ版で続ける"]
+    "warn": [
+      "ウェブ版でできないこと",
+      "リマインダー通知は Android アプリだけで使えます。ウェブ版のドライブへのバックアップは手動です。Android をお使いなら、Google Play のアプリがいちばん便利です。",
+      "ウェブ版で続ける"
+    ]
   },
   "ko": {
     "get": "Google Play에서 받기",
     "more": "기능 보기",
-    "note": "무료. Android, iPhone, iPad, 브라우저에서 써요.",
+    "note": "무료. Android는 앱, iPhone·iPad·컴퓨터는 웹 버전이에요.",
     "lang": "언어",
     "days": "한 칸이 하루예요. 눌러서 체크하고, 메모나 읽은 쪽수도 남길 수 있어요.",
     "focus": "포모도로, 스톱워치, 타이머 모두 목표에 연결할 수 있어요.",
     "facts": [
       [
         "데이터는 내 것",
-        "목표는 내 기기에 저장돼요. Android는 내 Google Drive에, iPhone과 웹은 파일로 백업할 수 있어요."
+        "목표는 내 기기에 저장돼요. Android와 컴퓨터는 내 Google Drive에, iPhone과 iPad는 파일로 백업할 수 있어요."
       ],
       [
         "iPhone, iPad, 웹",
@@ -318,6 +334,10 @@ window.METINLER = {
     ],
     "apple": "iPhone·iPad에 추가",
     "web": "웹에서 사용하기",
-    "warn": ["웹 버전은 기능이 적어요", "알림과 Drive 자동 백업은 Android 앱에서만 돼요. Android 휴대폰이라면 Google Play 앱이 가장 편해요.", "웹에서 계속하기"]
+    "warn": [
+      "웹 버전은 기능이 적어요",
+      "알림은 Android 앱에서만 되고, 웹에서는 Drive 백업을 직접 해요. Android 휴대폰이라면 Google Play 앱이 가장 편해요.",
+      "웹에서 계속하기"
+    ]
   }
 };

@@ -125,13 +125,11 @@
 ${first ? `<div class="once"><b>${first[0]}</b>${first[1]}<br><button class="kopya">${t.copy}</button></div>` : ''}
 <ol>${t.steps.map(([b, s], i) => `<li><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[i]}</svg><div><b>${i + 1}. ${b}</b><span>${s}</span></div></li>`).join('')}</ol>
 <div class="once"><b>${t.know}</b>${t.knowText}</div>
-<h2>${t.stuck}</h2>${t.help.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}
-${first ? '' : `<button class="kopya">${t.copy}</button>`}
+<h2>${t.stuck}</h2>${t.help.map(([q, a], i) => `<details><summary>${q}</summary><p>${a}</p>${i === 2 ? `<button class="kopya">${t.copy}</button>` : ''}</details>`).join('')}
 <button class="ac">${t.open}</button><p class="alt">${t.openNote}</p>`;
             main.querySelector('select').onchange = (e) => { lang = e.target.value; store(local, 'dil', lang); draw(); };
             main.querySelector('.ac').onclick = () => { store(session, 'tarayicida', '1'); store(local, 'dil', lang); history.replaceState(null, '', './'); scrollTo(0, 0); start(); };
-            const copy = main.querySelector('.kopya');
-            copy.onclick = async () => {
+            for (const copy of main.querySelectorAll('.kopya')) copy.onclick = async () => {
                 try { await navigator.clipboard.writeText('https://hedefapp.github.io/app/'); copy.textContent = t.copied; } catch { prompt(t.copy, 'https://hedefapp.github.io/app/'); }
             };
         };
