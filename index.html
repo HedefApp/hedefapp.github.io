@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <title>HedefApp goal tracker</title>
-<meta name="claude:search" content="Website for HedefApp, a free goal tracking app for Android. Shows the app's screens for goals, daily ticks, reminders, a focus timer, calendar and summary, with a language picker and a Google Play link. Teal product landing page.">
+<meta name="claude:search" content="Website for HedefApp, a free goal tracking app for Android, iPhone and iPad. Shows the app's screens for goals, daily ticks, reminders, a focus timer, calendar and summary, with a language picker, a Google Play link and buttons to add it to an iPhone or use it on the web. Teal product landing page.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Set a goal, count the days and tick off each one. A free goal tracker for Android.">
+<meta name="description" content="Set a goal, count the days and tick off each one. A free goal tracker for Android, iPhone and iPad.">
 <meta name="theme-color" content="#0E7490">
 <meta property="og:title" content="HedefApp: set a goal, count the days">
-<meta property="og:description" content="Goals, daily tracking and reminders in one app. Free for Android.">
+<meta property="og:description" content="Goals, daily tracking and reminders in one app. Free for Android, iPhone and iPad.">
 <meta property="og:image" content="https://hedefapp.github.io/img/paylasim.png">
 <meta property="og:url" content="https://hedefapp.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://hedefapp.github.io/">
+<link rel="apple-touch-icon" href="app/icon-180.png">
 <link rel="icon" href="img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="stil.css">
 </head>
@@ -30,8 +31,8 @@
     <div class="say">
       <h1 data-t="hero.0">Set a goal,<br>count the days</h1>
       <p data-t="hero.1">Goals, daily tracking and reminders in one app.</p>
-      <p class="go"><a class="btn" href="https://play.google.com/store/apps/details?id=com.r1cha.hedefApp" data-t="get">Get it on Google Play</a><a class="more" href="#days" data-t="more">See what it does</a></p>
-      <p class="note" data-t="note">Free. For Android.</p>
+      <p class="go"><a class="btn play" href="https://play.google.com/store/apps/details?id=com.r1cha.hedefApp" data-t="get">Get it on Google Play</a><a class="btn apple" href="app/#ekle" data-t="apple">Add to iPhone or iPad</a><a class="more web" href="app/" data-t="web">Use it on the web</a><a class="more tel" href="#days" data-t="more">See what it does</a></p>
+      <p class="note" data-t="note">Free. For Android, iPhone, iPad and your browser.</p>
     </div>
     <div class="stage">
       <svg viewBox="0 0 400 400" aria-hidden="true"><path d="M200 24A176 176 0 1 1 24 200" /><circle cx="37.400" cy="132.600" r="19"/><circle cx="75.500" cy="75.500" r="19"/><circle cx="132.600" cy="37.400" r="19"/></svg>
@@ -49,7 +50,7 @@
   </section>
 
   <section class="pair">
-    <div class="cut band"><div><h2 data-t="p3.0">Reminders<br>on your terms</h2><p data-t="p3.1">98 days before, or on the day itself.</p></div>
+    <div class="cut band"><div><h2 data-t="p3.0">Reminders<br>on your terms</h2><p data-t="p3.1">98 days before, or on the day itself. In the Android app.</p></div>
       <img class="phone" data-img="hatirlatma" src="img/en-hatirlatma.webp" alt="HedefApp screen" width="720" height="1440" loading="lazy"></div>
     <div class="cut band"><div><h2 data-t="p4.0">Break big goals<br>into steps</h2><p data-t="p4.1">Tick off subtasks and watch your progress grow.</p></div>
       <img class="phone" data-img="adimlar" src="img/en-adimlar.webp" alt="HedefApp screen" width="720" height="1440" loading="lazy"></div>
@@ -73,11 +74,12 @@
 
   <section class="end band">
     <div><h2 data-t="p8.0">No account,<br>just start</h2>
-      <a class="btn" href="https://play.google.com/store/apps/details?id=com.r1cha.hedefApp" data-t="get">Get it on Google Play</a></div>
+      <p class="go"><a class="btn play" href="https://play.google.com/store/apps/details?id=com.r1cha.hedefApp" data-t="get">Get it on Google Play</a><a class="btn apple" href="app/#ekle" data-t="apple">Add to iPhone or iPad</a><a class="more web" href="app/" data-t="web">Use it on the web</a></p></div>
     <dl>
-      <div><dt data-t="facts.0.0">Your data is yours</dt><dd data-t="facts.0.1">Goals are stored on your phone. You can back them up to your own Google Drive.</dd></div>
-      <div><dt data-t="facts.1.0">Quiet ads</dt><dd data-t="facts.1.1">The app is free. A small ad sits only at the end of the list and at the bottom of a goal page.</dd></div>
-      <div><dt data-t="facts.2.0">Five languages</dt><dd data-t="facts.2.1">English, Turkish, Chinese, Japanese and Korean.</dd></div>
+      <div><dt data-t="facts.0.0">Your data is yours</dt><dd data-t="facts.0.1">Goals are stored on your device. Back them up to your own Google Drive on Android, or to a file on iPhone and the web.</dd></div>
+      <div><dt data-t="facts.1.0">iPhone, iPad and web</dt><dd data-t="facts.1.1">Add it to your Home Screen from Safari and it opens like an app, even offline. Reminder notifications work only on Android for now.</dd></div>
+      <div><dt data-t="facts.2.0">Quiet ads</dt><dd data-t="facts.2.1">The app is free. On Android a small ad sits only at the end of the list and at the bottom of a goal page. The iPhone and web version has none.</dd></div>
+      <div><dt data-t="facts.3.0">Five languages</dt><dd data-t="facts.3.1">English, Turkish, Chinese, Japanese and Korean.</dd></div>
     </dl>
   </section>
 </main>
@@ -85,6 +87,10 @@
 <script src="metinler.js"></script>
 <script>
 {
+  // Telefonda tek düğme: Android'de Play, iPhone ve iPad'de ana ekrana ekleme. Bilgisayarda hepsi
+  const ua = navigator.userAgent;
+  document.documentElement.classList.add(/Android/.test(ua) ? 'android' : /iP(hone|ad|od)/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ? 'ios' : 'pc');
+
   const M = window.METINLER, sel = document.getElementById('lang');
   const show = (l) => {
     const at = (k) => k.split('.').reduce((o, i) => o?.[i], M[l]);
@@ -93,6 +99,7 @@
     for (const e of document.querySelectorAll('[data-t]')) e.innerHTML = at(e.dataset.t) ?? e.innerHTML;
     for (const e of document.querySelectorAll('[data-img]')) { e.src = `img/${l}-${e.dataset.img}.webp`; e.alt = `${M[l].alt}: ${at({ hedefler: 'hero.0', gunler: 'p2.0', hatirlatma: 'p3.0', adimlar: 'p4.0', odak: 'p5.0', takvim: 'p6.0', ozet: 'p7.0' }[e.dataset.img]).replace('<br>', ' ')}`; }
     document.querySelector('meta[name=description]').content = M[l].desc;
+    for (const e of document.querySelectorAll('.apple')) e.href = `app/?lang=${l}#ekle`;
     sel.value = l;
   };
   let saved; try { saved = localStorage.getItem('dil'); } catch {}

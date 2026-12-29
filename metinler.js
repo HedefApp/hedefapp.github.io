@@ -3,18 +3,22 @@ window.METINLER = {
   "en": {
     "get": "Get it on Google Play",
     "more": "See what it does",
-    "note": "Free. For Android.",
+    "note": "Free. For Android, iPhone, iPad and your browser.",
     "lang": "Language",
     "days": "Each square is one day of your 30. Tap it, tick it, and add a note or the number of pages you read if you like.",
     "focus": "Pomodoro, stopwatch or timer. Whichever you start, you can link it to a goal.",
     "facts": [
       [
         "Your data is yours",
-        "Goals are stored on your phone. You can back them up to your own Google Drive."
+        "Goals are stored on your device. Back them up to your own Google Drive on Android, or to a file on iPhone and the web."
+      ],
+      [
+        "iPhone, iPad and web",
+        "Add it to your Home Screen from Safari and it opens like an app, even offline. Reminder notifications work only on Android for now."
       ],
       [
         "Quiet ads",
-        "The app is free. A small ad sits only at the end of the list and at the bottom of a goal page."
+        "The app is free. On Android a small ad sits only at the end of the list and at the bottom of a goal page. The iPhone and web version has none."
       ],
       [
         "Five languages",
@@ -23,7 +27,7 @@ window.METINLER = {
     ],
     "privacy": "Privacy policy",
     "alt": "HedefApp screen",
-    "desc": "Set a goal, count the days and tick off each one. A free goal tracker for Android.",
+    "desc": "Set a goal, count the days and tick off each one. A free goal tracker for Android, iPhone and iPad.",
     "hero": [
       "Set a goal,<br>count the days",
       "Goals, daily tracking and reminders in one app."
@@ -34,7 +38,7 @@ window.METINLER = {
     ],
     "p3": [
       "Reminders<br>on your terms",
-      "98 days before, or on the day itself."
+      "98 days before, or on the day itself. In the Android app."
     ],
     "p4": [
       "Break big goals<br>into steps",
@@ -55,23 +59,29 @@ window.METINLER = {
     "p8": [
       "No account,<br>just start",
       "Your goals stay on your phone. Dark theme included."
-    ]
+    ],
+    "apple": "Add to iPhone or iPad",
+    "web": "Use it on the web"
   },
   "tr": {
     "get": "Google Play'den indir",
     "more": "Neler yapabiliyor?",
-    "note": "Ücretsiz. Android için.",
+    "note": "Ücretsiz. Android, iPhone, iPad ve tarayıcı için.",
     "lang": "Dil",
     "days": "30 günün bir kutusu bir gündür. Dokun, işaretle, istersen o güne bir not ya da okuduğun sayfa sayısını ekle.",
     "focus": "Pomodoro, kronometre ya da zamanlayıcı. Hangisini açarsan aç, hedefine bağlayabilirsin.",
     "facts": [
       [
         "Verin sende",
-        "Hedeflerin telefonunda saklanır. İstersen kendi Google Drive'ına yedeklersin."
+        "Hedeflerin cihazında saklanır. Android’de kendi Google Drive’ına, iPhone’da ve web’de dosyaya yedeklersin."
+      ],
+      [
+        "iPhone, iPad ve web",
+        "Safari’den ana ekranına eklersin, uygulama gibi açılır, internetsiz de çalışır. Hatırlatma bildirimi şimdilik yalnızca Android’de."
       ],
       [
         "Sakin reklamlar",
-        "Uygulama ücretsiz. Küçük bir reklam yalnızca listenin sonunda ve hedef sayfasının altında durur."
+        "Uygulama ücretsiz. Android’de küçük bir reklam yalnızca listenin sonunda ve hedef sayfasının altında durur. iPhone ve web sürümünde reklam yok."
       ],
       [
         "Beş dilde",
@@ -80,7 +90,7 @@ window.METINLER = {
     ],
     "privacy": "Gizlilik politikası",
     "alt": "HedefApp ekranı",
-    "desc": "Hedeflerini koy, günleri say, her gün işaretle. Android için ücretsiz hedef takip uygulaması.",
+    "desc": "Hedeflerini koy, günleri say, her gün işaretle. Android, iPhone ve iPad için ücretsiz hedef takip uygulaması.",
     "hero": [
       "Hedefini koy,<br>günleri say",
       "Hedefler, günlük takip ve hatırlatmalar tek uygulamada."
@@ -91,7 +101,7 @@ window.METINLER = {
     ],
     "p3": [
       "Ne zaman<br>istersen hatırlat",
-      "98 gün önce de olur, aynı gün de."
+      "98 gün önce de olur, aynı gün de. Android uygulamasında."
     ],
     "p4": [
       "Büyük hedefi<br>adımlara böl",
@@ -112,23 +122,29 @@ window.METINLER = {
     "p8": [
       "Hesap açmadan<br>hemen başla",
       "Hedeflerin telefonunda durur. Koyu tema da var."
-    ]
+    ],
+    "apple": "iPhone ya da iPad’e ekle",
+    "web": "Web’de kullan"
   },
   "zh": {
     "get": "前往 Google Play 下载",
     "more": "看看能做什么",
-    "note": "免费，适用于 Android。",
+    "note": "免费，适用于 Android、iPhone、iPad 和浏览器。",
     "lang": "语言",
     "days": "一格就是一天。点一下即可打勾，还可以写备注或记录读了多少页。",
     "focus": "番茄钟、秒表或定时器，都可以关联到目标。",
     "facts": [
       [
         "数据归你",
-        "目标保存在你的手机里，也可以备份到你自己的 Google 云端硬盘。"
+        "目标保存在你的设备上。Android 可备份到你自己的 Google 云端硬盘，iPhone 和网页版可备份为文件。"
+      ],
+      [
+        "iPhone、iPad 和网页版",
+        "从 Safari 添加到主屏幕后，就像 App 一样打开，离线也能用。提醒通知目前只有 Android 支持。"
       ],
       [
         "安静的广告",
-        "应用免费。小广告只出现在列表末尾和目标页面底部。"
+        "应用免费。Android 版的小广告只出现在列表末尾和目标页面底部，iPhone 和网页版没有广告。"
       ],
       [
         "五种语言",
@@ -137,7 +153,7 @@ window.METINLER = {
     ],
     "privacy": "隐私政策",
     "alt": "HedefApp 界面",
-    "desc": "设定目标，倒数日子，每天打勾。免费的 Android 目标管理应用。",
+    "desc": "设定目标，倒数日子，每天打勾。免费的目标管理应用，适用于 Android、iPhone 和 iPad。",
     "hero": [
       "设定目标，<br>倒数日子",
       "目标、打卡、提醒，一个应用就够。"
@@ -148,7 +164,7 @@ window.METINLER = {
     ],
     "p3": [
       "提醒时间<br>由你决定",
-      "提前98天可以，当天也可以。"
+      "提前98天可以，当天也可以。（Android 应用）"
     ],
     "p4": [
       "把大目标<br>拆成小步",
@@ -169,23 +185,29 @@ window.METINLER = {
     "p8": [
       "无需注册，<br>马上开始",
       "目标保存在手机里，还有深色主题。"
-    ]
+    ],
+    "apple": "添加到 iPhone 或 iPad",
+    "web": "在网页中使用"
   },
   "ja": {
     "get": "Google Play で入手",
     "more": "できることを見る",
-    "note": "無料。Android 用。",
+    "note": "無料。Android、iPhone、iPad、ブラウザで使えます。",
     "lang": "言語",
     "days": "ひとマスが一日。タップしてチェックし、メモや読んだページ数も残せます。",
     "focus": "ポモドーロ、ストップウォッチ、タイマー。どれも目標にひも付けられます。",
     "facts": [
       [
         "データはあなたのもの",
-        "目標はスマホの中に保存。自分の Google ドライブにバックアップもできます。"
+        "目標は端末の中に保存されます。Android では自分の Google ドライブに、iPhone とブラウザではファイルにバックアップできます。"
+      ],
+      [
+        "iPhone、iPad、ブラウザ",
+        "Safari からホーム画面に追加するとアプリのように開き、オフラインでも使えます。リマインダー通知は今のところ Android だけです。"
       ],
       [
         "控えめな広告",
-        "アプリは無料。小さな広告は一覧の最後と目標ページの下だけです。"
+        "アプリは無料。Android 版の小さな広告は一覧の最後と目標ページの下だけ。iPhone とブラウザ版に広告はありません。"
       ],
       [
         "5つの言語",
@@ -194,7 +216,7 @@ window.METINLER = {
     ],
     "privacy": "プライバシーポリシー",
     "alt": "HedefApp の画面",
-    "desc": "目標を決めて、日数を数え、毎日チェック。Android 用の無料目標管理アプリ。",
+    "desc": "目標を決めて、日数を数え、毎日チェック。Android、iPhone、iPad 用の無料目標管理アプリ。",
     "hero": [
       "目標を決めて、<br>日数を数えよう",
       "目標も記録も通知も、<br>ひとつのアプリで。"
@@ -205,7 +227,7 @@ window.METINLER = {
     ],
     "p3": [
       "通知は<br>好きなタイミングで",
-      "98日前でも、当日でも。"
+      "98日前でも、当日でも。（Android アプリ）"
     ],
     "p4": [
       "大きな目標は<br>小さく分けて",
@@ -226,23 +248,29 @@ window.METINLER = {
     "p8": [
       "登録なしで<br>すぐ始められる",
       "目標はスマホの中に保存。ダークテーマも。"
-    ]
+    ],
+    "apple": "iPhone・iPad に追加",
+    "web": "ブラウザで使う"
   },
   "ko": {
     "get": "Google Play에서 받기",
     "more": "기능 보기",
-    "note": "무료. Android용.",
+    "note": "무료. Android, iPhone, iPad, 브라우저에서 써요.",
     "lang": "언어",
     "days": "한 칸이 하루예요. 눌러서 체크하고, 메모나 읽은 쪽수도 남길 수 있어요.",
     "focus": "포모도로, 스톱워치, 타이머 모두 목표에 연결할 수 있어요.",
     "facts": [
       [
         "데이터는 내 것",
-        "목표는 휴대폰에 저장돼요. 원하면 내 Google Drive에 백업할 수 있어요."
+        "목표는 내 기기에 저장돼요. Android는 내 Google Drive에, iPhone과 웹은 파일로 백업할 수 있어요."
+      ],
+      [
+        "iPhone, iPad, 웹",
+        "Safari에서 홈 화면에 추가하면 앱처럼 열리고 오프라인에서도 돼요. 알림은 아직 Android에서만 돼요."
       ],
       [
         "조용한 광고",
-        "앱은 무료예요. 작은 광고는 목록 끝과 목표 화면 아래에만 있어요."
+        "앱은 무료예요. Android에서는 작은 광고가 목록 끝과 목표 화면 아래에만 있고, iPhone과 웹 버전에는 광고가 없어요."
       ],
       [
         "다섯 가지 언어",
@@ -251,7 +279,7 @@ window.METINLER = {
     ],
     "privacy": "개인정보처리방침",
     "alt": "HedefApp 화면",
-    "desc": "목표를 정하고 날짜를 세며 매일 체크하세요. Android용 무료 목표 관리 앱.",
+    "desc": "목표를 정하고 날짜를 세며 매일 체크하세요. Android, iPhone, iPad용 무료 목표 관리 앱.",
     "hero": [
       "목표를 정하고<br>날짜를 세요",
       "목표, 매일 기록, 알림을 앱 하나로."
@@ -262,7 +290,7 @@ window.METINLER = {
     ],
     "p3": [
       "알림은<br>원하는 때에",
-      "98일 전에도, 당일에도."
+      "98일 전에도, 당일에도. Android 앱에서 돼요."
     ],
     "p4": [
       "큰 목표는<br>작게 나누기",
@@ -283,6 +311,8 @@ window.METINLER = {
     "p8": [
       "가입 없이<br>바로 시작",
       "목표는 휴대폰에 저장돼요. 다크 테마도 있어요."
-    ]
+    ],
+    "apple": "iPhone·iPad에 추가",
+    "web": "웹에서 사용하기"
   }
 };

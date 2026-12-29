@@ -3,6 +3,8 @@
 The site at https://hedefapp.github.io: a single static page in five languages.
 
 - `index.html`, `stil.css`: the page
+- `app/`: the app itself for iPhone, iPad and browsers. **Built from the app repository** (`scripts/web/build.sh`), do not edit by hand
+- `.nojekyll`: without it GitHub Pages does not serve `app/_expo`
 - `privacy/`: privacy policy in English and Turkish. The app and Play Console link to this address, keep it
 - `metinler.js`: all text, one block per language
 - `img/`: app screens, named `<language>-<screen>.webp`
