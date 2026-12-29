@@ -71,3 +71,16 @@ footer a{padding-block:8px}
   .cut .phone{flex-basis:auto;height:380px;align-self:center;width:min(300px,82vw)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.dil{display:flex;gap:4px}
+.dil a{padding:10px 14px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none}
+.dil a[aria-current]{background:var(--deep)}
+.metin{padding-block:clamp(40px,6vw,72px)}
+.metin h1{font-size:clamp(36px,5vw,56px);color:var(--deep)}
+.metin h2{font-size:26px;margin-top:44px}
+.metin p,.metin li{max-width:42em;overflow-wrap:anywhere}
+.metin ul{margin:14px 0 0;padding-left:22px}
+.metin li+li{margin-top:8px}
+.metin table{margin-top:18px;border-collapse:collapse;max-width:46em}
+.metin th,.metin td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid #C9E3EA}
+.metin a{color:var(--teal)}
