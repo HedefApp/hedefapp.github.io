@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>HedefApp goal tracker</title>
+<title>HedefApp: goal tracker</title>
 <meta name="claude:search" content="Website for HedefApp, a free goal tracking app for Android, iPhone and iPad. Shows the app's screens for goals, daily ticks, reminders, a focus timer, calendar and summary, with a language picker, a Google Play link and buttons to add it to an iPhone or use it on the web. Teal product landing page.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Set a goal, count the days and tick off each one. A free goal tracker for Android, iPhone and iPad.">
+<meta name="description" content="Set a goal, count the days and tick off each one. A free goal tracker for Android, iPhone, iPad and computers.">
 <meta name="theme-color" content="#0E7490">
 <meta property="og:title" content="HedefApp: set a goal, count the days">
-<meta property="og:description" content="Goals, daily tracking and reminders in one app. Free for Android, iPhone and iPad.">
+<meta property="og:description" content="Goals, daily tracking and reminders in one app. Free for Android, iPhone, iPad and computers.">
 <meta property="og:image" content="https://hedefapp.github.io/img/paylasim.png">
 <meta property="og:url" content="https://hedefapp.github.io/">
 <meta name="twitter:card" content="summary_large_image">
@@ -45,12 +45,12 @@
     <div class="say">
       <h2 data-t="p2.0">One tick<br>every day</h2>
       <p data-t="p2.1">30 days of reading, 21 of water. Keep the chain.</p>
-      <p data-t="days">Each square is one day of your 30. Tap it, tick it, and add a note or the number of pages you read if you like.</p>
+      <p data-t="days">Each square is one day. Tap to tick it, and add a note or the number of pages you read if you like.</p>
     </div>
   </section>
 
   <section class="pair">
-    <div class="cut band"><div><h2 data-t="p3.0">Reminders<br>on your terms</h2><p data-t="p3.1">98 days before, or on the day itself. In the Android app.</p></div>
+    <div class="cut band"><div><h2 data-t="p3.0">Reminders<br>on your terms</h2><p data-t="p3.1">30 days before, or on the day itself. In the Android app.</p></div>
       <img class="phone" data-img="hatirlatma" src="img/en-hatirlatma.webp" alt="HedefApp screen" width="720" height="1440" loading="lazy"></div>
     <div class="cut band"><div><h2 data-t="p4.0">Break big goals<br>into steps</h2><p data-t="p4.1">Tick off subtasks and watch your progress grow.</p></div>
       <img class="phone" data-img="adimlar" src="img/en-adimlar.webp" alt="HedefApp screen" width="720" height="1440" loading="lazy"></div>
@@ -77,7 +77,7 @@
       <p class="go"><a class="btn play" href="https://play.google.com/store/apps/details?id=com.r1cha.hedefApp" data-t="get">Get it on Google Play</a><a class="btn apple" href="app/#ekle" data-t="apple">Add to iPhone or iPad</a><a class="more web" href="app/" data-t="web">Use it on the web</a></p></div>
     <dl>
       <div><dt data-t="facts.0.0">Your data is yours</dt><dd data-t="facts.0.1">Goals are stored on your device. Back them up to your own Google Drive on Android and computers, or to a file on iPhone and iPad.</dd></div>
-      <div><dt data-t="facts.1.0">iPhone, iPad and web</dt><dd data-t="facts.1.1">Add it to your Home Screen from Safari and it opens like an app, even offline. Reminder notifications work only on Android for now.</dd></div>
+      <div><dt data-t="facts.1.0">iPhone, iPad and web</dt><dd data-t="facts.1.1">On iPhone and iPad, add it to your Home Screen from Safari and it opens like an app. On a computer, use it in your browser. Both work offline. Reminder notifications work only on Android for now.</dd></div>
       <div><dt data-t="facts.2.0">Quiet ads</dt><dd data-t="facts.2.1">The app is free. On Android a small ad sits only at the end of the list and at the bottom of a goal page. The iPhone and web version has none.</dd></div>
       <div><dt data-t="facts.3.0">Five languages</dt><dd data-t="facts.3.1">English, Turkish, Chinese, Japanese and Korean.</dd></div>
     </dl>
@@ -90,7 +90,7 @@
   <a class="btn" href="https://play.google.com/store/apps/details?id=com.r1cha.hedefApp" data-t="get">Get it on Google Play</a>
   <a class="btn soft" href="app/" data-t="warn.2">Continue on the web</a>
 </dialog>
-<script src="metinler.js?v=8ec77366"></script>
+<script src="metinler.js?v=8e6f286a"></script>
 <script>
 {
   // Telefonda tek düğme: Android'de Play, iPhone ve iPad'de ana ekrana ekleme. Bilgisayarda hepsi
@@ -104,6 +104,7 @@
     // Metinler bu depodaki metinler.js'ten gelir; <br> için innerHTML kullanılır
     for (const e of document.querySelectorAll('[data-t]')) e.innerHTML = at(e.dataset.t) ?? e.innerHTML;
     for (const e of document.querySelectorAll('[data-img]')) { e.src = `img/${l}-${e.dataset.img}.webp`; e.alt = `${M[l].alt}: ${at({ hedefler: 'hero.0', gunler: 'p2.0', hatirlatma: 'p3.0', adimlar: 'p4.0', odak: 'p5.0', takvim: 'p6.0', ozet: 'p7.0' }[e.dataset.img]).replace('<br>', ' ')}`; }
+    document.title = M[l].title;
     document.querySelector('meta[name=description]').content = M[l].desc;
     for (const e of document.querySelectorAll('.apple')) e.href = `app/?lang=${l}#ekle`;
     sel.value = l;
