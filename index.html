@@ -1,10 +1,105 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>HedefApp - Goal Tracker</title>
+<meta charset="utf-8">
+<title>HedefApp goal tracker</title>
+<meta name="claude:search" content="Website for HedefApp, a free goal tracking app for Android. Shows the app's screens for goals, daily ticks, reminders, a focus timer, calendar and summary, with a language picker and a Google Play link. Teal product landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Set a goal, count the days and tick off each one. A free goal tracker for Android.">
+<meta name="theme-color" content="#0E7490">
+<meta property="og:title" content="HedefApp: set a goal, count the days">
+<meta property="og:description" content="Goals, daily tracking and reminders in one app. Free for Android.">
+<meta property="og:image" content="https://halsahin.github.io/img/paylasim.png">
+<meta property="og:url" content="https://halsahin.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://halsahin.github.io/">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="stil.css">
 </head>
 <body>
-    <h1>HedefApp - Goal Tracker Official Website</h1>
-    <p>Welcome to the official page of HedefApp.</p>
+<header class="band">
+  <a class="brand" href="#top"><img src="img/logo.svg" alt="" width="44" height="44">HedefApp</a>
+  <label><span class="sr" data-t="lang">Language</span>
+    <select id="lang">
+      <option value="en">English</option><option value="tr">Türkçe</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ko">한국어</option>
+    </select>
+  </label>
+</header>
+<main id="top">
+  <section class="hero band">
+    <div class="say">
+      <h1 data-t="hero.0">Set a goal,<br>count the days</h1>
+      <p data-t="hero.1">Goals, daily tracking and reminders in one app.</p>
+      <p class="go"><a class="btn" href="https://play.google.com/store/apps/details?id=com.r1cha.hedefApp" data-t="get">Get it on Google Play</a><a class="more" href="#days" data-t="more">See what it does</a></p>
+      <p class="note" data-t="note">Free. For Android.</p>
+    </div>
+    <div class="stage">
+      <svg viewBox="0 0 400 400" aria-hidden="true"><path d="M200 24A176 176 0 1 1 24 200" /><circle cx="37.400" cy="132.600" r="19"/><circle cx="75.500" cy="75.500" r="19"/><circle cx="132.600" cy="37.400" r="19"/></svg>
+      <img class="phone" data-img="hedefler" src="img/en-hedefler.webp" alt="HedefApp screen" width="720" height="1440">
+    </div>
+  </section>
+
+  <section class="row band" id="days">
+    <img class="phone" data-img="gunler" src="img/en-gunler.webp" alt="HedefApp screen" width="720" height="1440" loading="lazy">
+    <div class="say">
+      <h2 data-t="p2.0">One tick<br>every day</h2>
+      <p data-t="p2.1">30 days of reading, 21 of water. Keep the chain.</p>
+      <p data-t="days">Each square is one day of your 30. Tap it, tick it, and add a note or the number of pages you read if you like.</p>
+    </div>
+  </section>
+
+  <section class="pair">
+    <div class="cut band"><div><h2 data-t="p3.0">Reminders<br>on your terms</h2><p data-t="p3.1">98 days before, or on the day itself.</p></div>
+      <img class="phone" data-img="hatirlatma" src="img/en-hatirlatma.webp" alt="HedefApp screen" width="720" height="1440" loading="lazy"></div>
+    <div class="cut band"><div><h2 data-t="p4.0">Break big goals<br>into steps</h2><p data-t="p4.1">Tick off subtasks and watch your progress grow.</p></div>
+      <img class="phone" data-img="adimlar" src="img/en-adimlar.webp" alt="HedefApp screen" width="720" height="1440" loading="lazy"></div>
+  </section>
+
+  <section class="row flip night band">
+    <img class="phone" data-img="odak" src="img/en-odak.webp" alt="HedefApp screen" width="720" height="1440" loading="lazy">
+    <div class="say">
+      <h2 data-t="p5.0">Press start<br>and focus</h2>
+      <p data-t="p5.1">The time you put in is saved to your goal.</p>
+      <p data-t="focus">Pomodoro, stopwatch or timer. Whichever you start, you can link it to a goal.</p>
+    </div>
+  </section>
+
+  <section class="pair white">
+    <div class="cut band"><div><h2 data-t="p6.0">Your whole plan<br>on a calendar</h2><p data-t="p6.1">See what is due on any day at a glance.</p></div>
+      <img class="phone" data-img="takvim" src="img/en-takvim.webp" alt="HedefApp screen" width="720" height="1440" loading="lazy"></div>
+    <div class="cut band"><div><h2 data-t="p7.0">See how far<br>you have come</h2><p data-t="p7.1">Your week, your streaks and what you finished.</p></div>
+      <img class="phone" data-img="ozet" src="img/en-ozet.webp" alt="HedefApp screen" width="720" height="1440" loading="lazy"></div>
+  </section>
+
+  <section class="end band">
+    <div><h2 data-t="p8.0">No account,<br>just start</h2>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.r1cha.hedefApp" data-t="get">Get it on Google Play</a></div>
+    <dl>
+      <div><dt data-t="facts.0.0">Your data is yours</dt><dd data-t="facts.0.1">Goals are stored on your phone. You can back them up to your own Google Drive.</dd></div>
+      <div><dt data-t="facts.1.0">Quiet ads</dt><dd data-t="facts.1.1">The app is free. A small ad sits only at the end of the list and at the bottom of a goal page.</dd></div>
+      <div><dt data-t="facts.2.0">Five languages</dt><dd data-t="facts.2.1">English, Turkish, Chinese, Japanese and Korean.</dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="band"><span>HedefApp</span><a href="https://docs.google.com/document/d/1NE0V9-bV2AWvKV8pqO0yM58ohRkRcugoDvgeQ6rZPZo/edit?usp=sharing" data-t="privacy">Privacy policy</a></footer>
+<script src="metinler.js"></script>
+<script>
+{
+  const M = window.METINLER, sel = document.getElementById('lang');
+  const show = (l) => {
+    const at = (k) => k.split('.').reduce((o, i) => o?.[i], M[l]);
+    document.documentElement.lang = l;
+    // Metinler bu depodaki metinler.js'ten gelir; <br> için innerHTML kullanılır
+    for (const e of document.querySelectorAll('[data-t]')) e.innerHTML = at(e.dataset.t) ?? e.innerHTML;
+    for (const e of document.querySelectorAll('[data-img]')) { e.src = `img/${l}-${e.dataset.img}.webp`; e.alt = `${M[l].alt}: ${at({ hedefler: 'hero.0', gunler: 'p2.0', hatirlatma: 'p3.0', adimlar: 'p4.0', odak: 'p5.0', takvim: 'p6.0', ozet: 'p7.0' }[e.dataset.img]).replace('<br>', ' ')}`; }
+    document.querySelector('meta[name=description]').content = M[l].desc;
+    sel.value = l;
+  };
+  let saved; try { saved = localStorage.getItem('dil'); } catch {}
+  const asked = new URLSearchParams(location.search).get('lang');
+  show([asked, saved, ...(navigator.languages ?? []).map((x) => x.slice(0, 2))].find((l) => Object.hasOwn(M, l ?? '')) ?? 'en');
+  sel.addEventListener('change', () => { show(sel.value); try { localStorage.setItem('dil', sel.value); } catch {} });
+}
+</script>
 </body>
 </html>

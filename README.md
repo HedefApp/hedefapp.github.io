@@ -1,1 +1,9 @@
-# halsahin.github.io
+# HedefApp website
+
+The site at https://halsahin.github.io: a single static page in five languages.
+
+- `index.html`, `stil.css`: the page
+- `metinler.js`: all text, one block per language
+- `img/`: app screens, named `<language>-<screen>.webp`
+- `fonts/`: Figtree (SIL Open Font License, see `fonts/OFL.txt`)
+- `app-ads.txt`: read by AdMob from the root of this address. **Do not move or delete it, and do not rename this repository**, or the address changes.

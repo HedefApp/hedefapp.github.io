@@ -1,0 +1,288 @@
+// Sayfadaki bütün metinler. Yeni dil: buraya bir blok, img/ içine o dilin ekranları, index.html'deki listeye bir satır.
+window.METINLER = {
+  "en": {
+    "get": "Get it on Google Play",
+    "more": "See what it does",
+    "note": "Free. For Android.",
+    "lang": "Language",
+    "days": "Each square is one day of your 30. Tap it, tick it, and add a note or the number of pages you read if you like.",
+    "focus": "Pomodoro, stopwatch or timer. Whichever you start, you can link it to a goal.",
+    "facts": [
+      [
+        "Your data is yours",
+        "Goals are stored on your phone. You can back them up to your own Google Drive."
+      ],
+      [
+        "Quiet ads",
+        "The app is free. A small ad sits only at the end of the list and at the bottom of a goal page."
+      ],
+      [
+        "Five languages",
+        "English, Turkish, Chinese, Japanese and Korean."
+      ]
+    ],
+    "privacy": "Privacy policy",
+    "alt": "HedefApp screen",
+    "desc": "Set a goal, count the days and tick off each one. A free goal tracker for Android.",
+    "hero": [
+      "Set a goal,<br>count the days",
+      "Goals, daily tracking and reminders in one app."
+    ],
+    "p2": [
+      "One tick<br>every day",
+      "30 days of reading, 21 of water. Keep the chain."
+    ],
+    "p3": [
+      "Reminders<br>on your terms",
+      "98 days before, or on the day itself."
+    ],
+    "p4": [
+      "Break big goals<br>into steps",
+      "Tick off subtasks and watch your progress grow."
+    ],
+    "p5": [
+      "Press start<br>and focus",
+      "The time you put in is saved to your goal."
+    ],
+    "p6": [
+      "Your whole plan<br>on a calendar",
+      "See what is due on any day at a glance."
+    ],
+    "p7": [
+      "See how far<br>you have come",
+      "Your week, your streaks and what you finished."
+    ],
+    "p8": [
+      "No account,<br>just start",
+      "Your goals stay on your phone. Dark theme included."
+    ]
+  },
+  "tr": {
+    "get": "Google Play'den indir",
+    "more": "Neler yapabiliyor?",
+    "note": "Ücretsiz. Android için.",
+    "lang": "Dil",
+    "days": "30 günün bir kutusu bir gündür. Dokun, işaretle, istersen o güne bir not ya da okuduğun sayfa sayısını ekle.",
+    "focus": "Pomodoro, kronometre ya da zamanlayıcı. Hangisini açarsan aç, hedefine bağlayabilirsin.",
+    "facts": [
+      [
+        "Verin sende",
+        "Hedeflerin telefonunda saklanır. İstersen kendi Google Drive'ına yedeklersin."
+      ],
+      [
+        "Sakin reklamlar",
+        "Uygulama ücretsiz. Küçük bir reklam yalnızca listenin sonunda ve hedef sayfasının altında durur."
+      ],
+      [
+        "Beş dilde",
+        "Türkçe, İngilizce, Çince, Japonca ve Korece."
+      ]
+    ],
+    "privacy": "Gizlilik politikası",
+    "alt": "HedefApp ekranı",
+    "desc": "Hedeflerini koy, günleri say, her gün işaretle. Android için ücretsiz hedef takip uygulaması.",
+    "hero": [
+      "Hedefini koy,<br>günleri say",
+      "Hedefler, günlük takip ve hatırlatmalar tek uygulamada."
+    ],
+    "p2": [
+      "Her gün<br>bir işaret",
+      "30 gün kitap, 21 gün su. Zinciri gör, bozma."
+    ],
+    "p3": [
+      "Ne zaman<br>istersen hatırlat",
+      "98 gün önce de olur, aynı gün de."
+    ],
+    "p4": [
+      "Büyük hedefi<br>adımlara böl",
+      "Alt görevleri bitirdikçe ilerlemen dolar."
+    ],
+    "p5": [
+      "Başla ve<br>odaklan",
+      "Çalıştığın süre doğrudan hedefine yazılır."
+    ],
+    "p6": [
+      "Takvimde<br>hepsi bir arada",
+      "Hangi gün ne var, bir bakışta gör."
+    ],
+    "p7": [
+      "Ne kadar yol<br>aldığını gör",
+      "Haftan, serilerin ve bitirdiklerin."
+    ],
+    "p8": [
+      "Hesap açmadan<br>hemen başla",
+      "Hedeflerin telefonunda durur. Koyu tema da var."
+    ]
+  },
+  "zh": {
+    "get": "前往 Google Play 下载",
+    "more": "看看能做什么",
+    "note": "免费，适用于 Android。",
+    "lang": "语言",
+    "days": "一格就是一天。点一下即可打勾，还可以写备注或记录读了多少页。",
+    "focus": "番茄钟、秒表或定时器，都可以关联到目标。",
+    "facts": [
+      [
+        "数据归你",
+        "目标保存在你的手机里，也可以备份到你自己的 Google 云端硬盘。"
+      ],
+      [
+        "安静的广告",
+        "应用免费。小广告只出现在列表末尾和目标页面底部。"
+      ],
+      [
+        "五种语言",
+        "中文、英语、土耳其语、日语和韩语。"
+      ]
+    ],
+    "privacy": "隐私政策",
+    "alt": "HedefApp 界面",
+    "desc": "设定目标，倒数日子，每天打勾。免费的 Android 目标管理应用。",
+    "hero": [
+      "设定目标，<br>倒数日子",
+      "目标、打卡、提醒，一个应用就够。"
+    ],
+    "p2": [
+      "每天<br>打一个勾",
+      "30天阅读，21天喝水，坚持看得见。"
+    ],
+    "p3": [
+      "提醒时间<br>由你决定",
+      "提前98天可以，当天也可以。"
+    ],
+    "p4": [
+      "把大目标<br>拆成小步",
+      "每完成一个子任务，进度就前进一点。"
+    ],
+    "p5": [
+      "点击开始，<br>专注当下",
+      "投入的时间会直接记到目标里。"
+    ],
+    "p6": [
+      "全部计划<br>都在日历上",
+      "哪天有什么，一眼就能看到。"
+    ],
+    "p7": [
+      "看看自己<br>走了多远",
+      "本周记录、连续天数和已完成的目标。"
+    ],
+    "p8": [
+      "无需注册，<br>马上开始",
+      "目标保存在手机里，还有深色主题。"
+    ]
+  },
+  "ja": {
+    "get": "Google Play で入手",
+    "more": "できることを見る",
+    "note": "無料。Android 用。",
+    "lang": "言語",
+    "days": "ひとマスが一日。タップしてチェックし、メモや読んだページ数も残せます。",
+    "focus": "ポモドーロ、ストップウォッチ、タイマー。どれも目標にひも付けられます。",
+    "facts": [
+      [
+        "データはあなたのもの",
+        "目標はスマホの中に保存。自分の Google ドライブにバックアップもできます。"
+      ],
+      [
+        "控えめな広告",
+        "アプリは無料。小さな広告は一覧の最後と目標ページの下だけです。"
+      ],
+      [
+        "5つの言語",
+        "日本語、英語、トルコ語、中国語、韓国語。"
+      ]
+    ],
+    "privacy": "プライバシーポリシー",
+    "alt": "HedefApp の画面",
+    "desc": "目標を決めて、日数を数え、毎日チェック。Android 用の無料目標管理アプリ。",
+    "hero": [
+      "目標を決めて、<br>日数を数えよう",
+      "目標も記録も通知も、<br>ひとつのアプリで。"
+    ],
+    "p2": [
+      "毎日ひとつ、<br>チェックを",
+      "30日読書、21日水分補給。続いた日が見える。"
+    ],
+    "p3": [
+      "通知は<br>好きなタイミングで",
+      "98日前でも、当日でも。"
+    ],
+    "p4": [
+      "大きな目標は<br>小さく分けて",
+      "サブタスクを終えるたびに、進み具合が伸びる。"
+    ],
+    "p5": [
+      "スタートを押して<br>集中",
+      "使った時間は、そのまま目標に記録。"
+    ],
+    "p6": [
+      "予定をまるごと<br>カレンダーで",
+      "いつ何があるか、ひと目でわかる。"
+    ],
+    "p7": [
+      "どこまで来たか<br>ふり返る",
+      "今週の記録、連続日数、達成した目標。"
+    ],
+    "p8": [
+      "登録なしで<br>すぐ始められる",
+      "目標はスマホの中に保存。ダークテーマも。"
+    ]
+  },
+  "ko": {
+    "get": "Google Play에서 받기",
+    "more": "기능 보기",
+    "note": "무료. Android용.",
+    "lang": "언어",
+    "days": "한 칸이 하루예요. 눌러서 체크하고, 메모나 읽은 쪽수도 남길 수 있어요.",
+    "focus": "포모도로, 스톱워치, 타이머 모두 목표에 연결할 수 있어요.",
+    "facts": [
+      [
+        "데이터는 내 것",
+        "목표는 휴대폰에 저장돼요. 원하면 내 Google Drive에 백업할 수 있어요."
+      ],
+      [
+        "조용한 광고",
+        "앱은 무료예요. 작은 광고는 목록 끝과 목표 화면 아래에만 있어요."
+      ],
+      [
+        "다섯 가지 언어",
+        "한국어, 영어, 튀르키예어, 중국어, 일본어."
+      ]
+    ],
+    "privacy": "개인정보처리방침",
+    "alt": "HedefApp 화면",
+    "desc": "목표를 정하고 날짜를 세며 매일 체크하세요. Android용 무료 목표 관리 앱.",
+    "hero": [
+      "목표를 정하고<br>날짜를 세요",
+      "목표, 매일 기록, 알림을 앱 하나로."
+    ],
+    "p2": [
+      "매일 하나씩<br>체크",
+      "30일 독서, 21일 물 마시기. 이어 온 날이 보여요."
+    ],
+    "p3": [
+      "알림은<br>원하는 때에",
+      "98일 전에도, 당일에도."
+    ],
+    "p4": [
+      "큰 목표는<br>작게 나누기",
+      "하위 작업을 끝낼 때마다 진행률이 올라가요."
+    ],
+    "p5": [
+      "시작을 누르고<br>집중하세요",
+      "들인 시간이 목표에 바로 기록돼요."
+    ],
+    "p6": [
+      "모든 계획을<br>캘린더에서",
+      "어느 날 무엇이 있는지 한눈에."
+    ],
+    "p7": [
+      "얼마나 왔는지<br>돌아보기",
+      "이번 주 기록, 연속 일수, 완료한 목표."
+    ],
+    "p8": [
+      "가입 없이<br>바로 시작",
+      "목표는 휴대폰에 저장돼요. 다크 테마도 있어요."
+    ]
+  }
+};
