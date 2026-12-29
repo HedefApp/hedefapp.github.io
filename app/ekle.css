@@ -9,7 +9,7 @@
 html,body{margin:0;height:100%}
 html{background:#0E7490;-webkit-text-size-adjust:100%}
 body.app{overflow:hidden;overscroll-behavior:none}
-body.app #root{display:flex;height:100%;max-width:720px;margin:0 auto;overflow:hidden;position:relative}
+body.app #root{display:flex;height:100%;overflow:hidden;position:relative}
 /* iPhone 16 pikselden küçük yazı alanına dokununca sayfayı büyütür */
 @supports(-webkit-touch-callout:none){body.app input,body.app textarea{font-size:16px!important}}
 @media(pointer:coarse){body.app{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}body.app input,body.app textarea{-webkit-user-select:text;user-select:text}}

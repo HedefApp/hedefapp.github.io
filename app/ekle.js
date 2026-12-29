@@ -16,7 +16,7 @@
                 ['The icon opens a Safari tab', 'Delete the icon and add it again. This time turn on Open as Web App in step 3.'],
                 ['I came from Instagram, WhatsApp or another app', 'Copy the address with the button below and paste it into Safari.'],
                 ['I already entered goals in the browser', 'In the browser, go to Settings and tap Back up. Then open the app on your Home Screen, go to Settings and tap Restore a backup.']],
-            know: 'Good to know', knowText: 'Reminder notifications and Google Drive backup work only in the Android app for now. Your goals are stored on this device, so back up from Settings now and then.',
+            know: 'The web version is lighter', knowText: 'Reminder notifications and automatic Google Drive backup work only in the Android app, which gives you the best experience. Your goals are stored on this device, so back up from Settings now and then.',
             open: 'Use it in the browser', openNote: 'Goals you enter in the browser do not move to the Home Screen app by themselves.',
         },
         tr: {
@@ -32,7 +32,7 @@
                 ['Simge Safari’de sekme açıyor', 'Simgeyi sil ve yeniden ekle. Bu kez 3. adımda Web Uygulaması Olarak Aç’ı aç.'],
                 ['Instagram, WhatsApp gibi bir uygulamadan geldim', 'Aşağıdaki düğmeyle adresi kopyala, Safari’ye yapıştır.'],
                 ['Hedeflerimi tarayıcıda girmiştim', 'Tarayıcıda Ayarlar’a gir, Yedek al’a dokun. Sonra ana ekrandaki uygulamayı aç, Ayarlar’dan Yedeği geri yükle’ye dokun.']],
-            know: 'Bilmende fayda var', knowText: 'Hatırlatma bildirimleri ve Google Drive yedeği şimdilik yalnızca Android uygulamasında çalışıyor. Hedeflerin bu cihazda saklanır, arada bir Ayarlar’dan yedek al.',
+            know: 'Bu, web sürümü', knowText: 'Hatırlatma bildirimleri ve otomatik Google Drive yedeği yalnızca Android uygulamasında çalışır, en iyi deneyim orada. Hedeflerin bu cihazda saklanır, arada bir Ayarlar’dan yedek al.',
             open: 'Tarayıcıda kullan', openNote: 'Tarayıcıda girdiğin hedefler ana ekrandaki uygulamaya kendiliğinden geçmez.',
         },
         zh: {
@@ -48,7 +48,7 @@
                 ['图标打开的是 Safari 标签页', '删除图标后重新添加，这次在第 3 步打开“作为网页 App 打开”。'],
                 ['我是从微信、Instagram 等 App 进来的', '用下面的按钮拷贝网址，粘贴到 Safari 中打开。'],
                 ['我已经在浏览器里录入了目标', '在浏览器中进入“设置”，轻点“备份”。然后打开主屏幕上的 App，在“设置”中恢复备份。']],
-            know: '使用须知', knowText: '提醒通知和 Google 云端硬盘备份目前只有 Android 应用支持。目标保存在这台设备上，请不时在“设置”中备份。',
+            know: '这是网页版', knowText: '提醒通知和 Google 云端硬盘自动备份只有 Android 应用支持，那里的体验最完整。目标保存在这台设备上，请不时在“设置”中备份。',
             open: '在浏览器中使用', openNote: '在浏览器里录入的目标不会自动转到主屏幕上的 App。',
         },
         ja: {
@@ -64,7 +64,7 @@
                 ['アイコンから Safari のタブが開く', 'アイコンを削除して追加し直し、手順3で「ウェブアプリとして開く」をオンにしてください。'],
                 ['LINE や Instagram などのアプリから来た', '下のボタンでアドレスをコピーして、Safari に貼り付けてください。'],
                 ['先にブラウザで目標を入力した', 'ブラウザの設定でバックアップし、ホーム画面のアプリの設定から復元してください。']],
-            know: '知っておいてほしいこと', knowText: 'リマインダー通知と Google ドライブへのバックアップは、今のところ Android アプリだけで使えます。目標はこの端末に保存されるので、ときどき設定からバックアップしてください。',
+            know: 'これはウェブ版です', knowText: 'リマインダー通知と Google ドライブへの自動バックアップは Android アプリだけで使えます。すべての機能が使えるのは Android アプリです。目標はこの端末に保存されるので、ときどき設定からバックアップしてください。',
             open: 'ブラウザで使う', openNote: 'ブラウザで入力した目標は、ホーム画面のアプリに自動では移りません。',
         },
         ko: {
@@ -80,7 +80,7 @@
                 ['아이콘을 누르면 Safari 탭이 열려요', '아이콘을 지우고 다시 추가하세요. 이번에는 3단계에서 웹 앱으로 열기를 켜세요.'],
                 ['카카오톡이나 Instagram 같은 앱에서 왔어요', '아래 버튼으로 주소를 복사해 Safari에 붙여 넣으세요.'],
                 ['브라우저에서 이미 목표를 입력했어요', '브라우저의 설정에서 백업한 다음, 홈 화면 앱의 설정에서 백업을 복원하세요.']],
-            know: '알아 두세요', knowText: '알림과 Google Drive 백업은 아직 Android 앱에서만 돼요. 목표는 이 기기에 저장되니 가끔 설정에서 백업하세요.',
+            know: '웹 버전이에요', knowText: '알림과 Google Drive 자동 백업은 Android 앱에서만 돼요. 모든 기능은 Android 앱에 있어요. 목표는 이 기기에 저장되니 가끔 설정에서 백업하세요.',
             open: '브라우저에서 사용하기', openNote: '브라우저에서 입력한 목표는 홈 화면 앱으로 저절로 옮겨지지 않아요.',
         },
     };
@@ -124,9 +124,9 @@
 <h1>${!apple ? t.titleOther : pad ? t.titlePad : t.titlePhone}</h1><p>${t.lead}</p>
 ${first ? `<div class="once"><b>${first[0]}</b>${first[1]}<br><button class="kopya">${t.copy}</button></div>` : ''}
 <ol>${t.steps.map(([b, s], i) => `<li><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[i]}</svg><div><b>${i + 1}. ${b}</b><span>${s}</span></div></li>`).join('')}</ol>
+<div class="once"><b>${t.know}</b>${t.knowText}</div>
 <h2>${t.stuck}</h2>${t.help.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}
 ${first ? '' : `<button class="kopya">${t.copy}</button>`}
-<h2>${t.know}</h2><p>${t.knowText}</p>
 <button class="ac">${t.open}</button><p class="alt">${t.openNote}</p>`;
             main.querySelector('select').onchange = (e) => { lang = e.target.value; store(local, 'dil', lang); draw(); };
             main.querySelector('.ac').onclick = () => { store(session, 'tarayicida', '1'); store(local, 'dil', lang); history.replaceState(null, '', './'); scrollTo(0, 0); start(); };

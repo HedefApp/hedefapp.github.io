@@ -61,7 +61,8 @@ window.METINLER = {
       "Your goals stay on your phone. Dark theme included."
     ],
     "apple": "Add to iPhone or iPad",
-    "web": "Use it on the web"
+    "web": "Use it on the web",
+    "warn": ["The web version is lighter", "Reminder notifications and automatic Drive backup work only in the Android app. If you have an Android phone, the app on Google Play is the best way to use HedefApp.", "Continue on the web"]
   },
   "tr": {
     "get": "Google Play'den indir",
@@ -124,7 +125,8 @@ window.METINLER = {
       "Hedeflerin telefonunda durur. Koyu tema da var."
     ],
     "apple": "iPhone ya da iPad’e ekle",
-    "web": "Web’de kullan"
+    "web": "Web’de kullan",
+    "warn": ["Web sürümünde her şey yok", "Hatırlatma bildirimleri ve otomatik Drive yedeği yalnızca Android uygulamasında çalışır. Telefonun Android ise en iyi deneyim Google Play’deki uygulamada.", "Web’de devam et"]
   },
   "zh": {
     "get": "前往 Google Play 下载",
@@ -187,7 +189,8 @@ window.METINLER = {
       "目标保存在手机里，还有深色主题。"
     ],
     "apple": "添加到 iPhone 或 iPad",
-    "web": "在网页中使用"
+    "web": "在网页中使用",
+    "warn": ["网页版功能较少", "提醒通知和云端硬盘自动备份只有 Android 应用支持。如果你用 Android 手机，Google Play 上的应用体验最完整。", "继续使用网页版"]
   },
   "ja": {
     "get": "Google Play で入手",
@@ -250,7 +253,8 @@ window.METINLER = {
       "目標はスマホの中に保存。ダークテーマも。"
     ],
     "apple": "iPhone・iPad に追加",
-    "web": "ブラウザで使う"
+    "web": "ブラウザで使う",
+    "warn": ["ウェブ版でできないこと", "リマインダー通知とドライブへの自動バックアップは Android アプリだけで使えます。Android をお使いなら、Google Play のアプリがいちばん便利です。", "ウェブ版で続ける"]
   },
   "ko": {
     "get": "Google Play에서 받기",
@@ -313,6 +317,7 @@ window.METINLER = {
       "목표는 휴대폰에 저장돼요. 다크 테마도 있어요."
     ],
     "apple": "iPhone·iPad에 추가",
-    "web": "웹에서 사용하기"
+    "web": "웹에서 사용하기",
+    "warn": ["웹 버전은 기능이 적어요", "알림과 Drive 자동 백업은 Android 앱에서만 돼요. Android 휴대폰이라면 Google Play 앱이 가장 편해요.", "웹에서 계속하기"]
   }
 };

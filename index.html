@@ -84,6 +84,12 @@
   </section>
 </main>
 <footer class="band"><span>HedefApp</span><a href="privacy/" data-t="privacy">Privacy policy</a></footer>
+<dialog id="uyari" aria-labelledby="uyari-b">
+  <h2 id="uyari-b" data-t="warn.0">The web version is lighter</h2>
+  <p data-t="warn.1">Reminder notifications and automatic Drive backup work only in the Android app.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.r1cha.hedefApp" data-t="get">Get it on Google Play</a>
+  <a class="btn soft" href="app/" data-t="warn.2">Continue on the web</a>
+</dialog>
 <script src="metinler.js"></script>
 <script>
 {
@@ -105,6 +111,11 @@
   let saved; try { saved = localStorage.getItem('dil'); } catch {}
   const asked = new URLSearchParams(location.search).get('lang');
   show([asked, saved, ...(navigator.languages ?? []).map((x) => x.slice(0, 2))].find((l) => Object.hasOwn(M, l ?? '')) ?? 'en');
+  // Web'e geçmeden önce neyin eksik olduğu söylenir
+  const warn = document.getElementById('uyari');
+  for (const e of document.querySelectorAll('.web')) e.addEventListener('click', (ev) => { if (ev.ctrlKey || ev.metaKey || ev.shiftKey || !warn.showModal) return; ev.preventDefault(); warn.showModal(); });
+  warn.addEventListener('click', (ev) => { if (ev.target === warn) warn.close(); });
+  addEventListener('pageshow', (ev) => { if (ev.persisted && warn.open) warn.close(); });
   sel.addEventListener('change', () => { show(sel.value); try { localStorage.setItem('dil', sel.value); } catch {} });
 }
 </script>

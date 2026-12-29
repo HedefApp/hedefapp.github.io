@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<title>HedefApp</title>
+<script>
+// Google girişinden dönülen sayfa (src/utils/googleAuth.web.js)
+const answer = location.hash.slice(1) || location.search.slice(1);
+history.replaceState(null, '', location.pathname);
+const channel = new BroadcastChannel('hedefapp-google');
+channel.postMessage(answer);
+setTimeout(() => { channel.close(); close(); }, 150);
+</script>

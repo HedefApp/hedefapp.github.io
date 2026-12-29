@@ -1,6 +1,6 @@
 // Uygulama internetsiz de açılsın. FILES ve sürüm derlemede yazılır (scripts/web/finish.mjs).
-const FILES = ['./', '_expo/static/js/web/index-130b49ddfdd1cefa660492f8427d7266.js', 'dosya/Feather.ca4b48e04dc1ce10bfbddb262c8b835f.ttf', 'dosya/down.5d3a5c3005bed13682ef9f27207b2019.png', 'dosya/next.5cd69239c26b01e3a70a5b852b034f8e.png', 'dosya/previous.87e5b6811f7ec9c6b4991b334b565992.png', 'dosya/up.09f8dc4c9ffd6c59e9884027c5008080.png', 'ekle.css', 'ekle.js', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
-const CACHE = 'hedefapp-ad05588e90';
+const FILES = ['./', '_expo/static/js/web/index-77451780f6e3c8d040cbc46ea1120c72.js', 'dosya/Feather.ca4b48e04dc1ce10bfbddb262c8b835f.ttf', 'dosya/down.5d3a5c3005bed13682ef9f27207b2019.png', 'dosya/next.5cd69239c26b01e3a70a5b852b034f8e.png', 'dosya/previous.87e5b6811f7ec9c6b4991b334b565992.png', 'dosya/up.09f8dc4c9ffd6c59e9884027c5008080.png', 'ekle.css', 'ekle.js', 'google.html', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'hedefapp-f847d25e84';
 
 self.addEventListener('install', (e) => {
     e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
