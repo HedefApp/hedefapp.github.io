@@ -1,6 +1,6 @@
 # HedefApp website
 
-The site at https://halsahin.github.io: a single static page in five languages.
+The site at https://hedefapp.github.io: a single static page in five languages.
 
 - `index.html`, `stil.css`: the page
 - `privacy/`: privacy policy in English and Turkish. The app and Play Console link to this address, keep it
